@@ -1,0 +1,29 @@
+.dashboard__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.dashboard__featured { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.dashboard__recent { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+
+.role-tile { display: flex; flex-direction: column; gap: 8px; }
+.role-tile p { font-size: 14px; }
+.role-tile__icon {
+  width: 42px; height: 42px; border-radius: 12px; background: var(--accent-soft);
+  color: var(--accent-ink); display: grid; place-items: center; margin-bottom: 8px;
+}
+.role-tile__foot { margin-top: auto; padding-top: 12px; display: flex; justify-content: space-between; align-items: center; }
+
+.progress-card { display: flex; flex-direction: column; gap: 14px; }
+.progress-card:hover { border-color: var(--line-2); }
+.progress-card h3 { margin-top: 2px; }
+.progress-card p { font-size: 13px; }
+.progress-card__role { font-size: 12px; font-weight: 600; color: var(--accent-ink); text-transform: uppercase; letter-spacing: .04em; }
+.progress-card__bar { height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
+.progress-card__bar span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+.progress-card__meta { color: var(--ink-2); font-weight: 500; margin-top: auto; }
+
+@media (max-width: 1000px) {
+  .dashboard__featured { grid-template-columns: repeat(2, 1fr); }
+  .dashboard__recent { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .dashboard__stats { grid-template-columns: 1fr; }
+  .dashboard__featured { grid-template-columns: 1fr; }
+}

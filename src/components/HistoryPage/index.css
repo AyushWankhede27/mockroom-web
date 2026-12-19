@@ -1,0 +1,19 @@
+.history-page__filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.history-page__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.history-page__layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.history__detail { position: sticky; top: 24px; display: flex; flex-direction: column; gap: 16px; }
+.history__detail h2 { margin-top: -6px; }
+.history__score { font-size: 44px; font-weight: 600; color: var(--accent-ink); line-height: 1; letter-spacing: -0.03em; }
+.history__score span { font-size: 16px; color: var(--ink-3); font-weight: 500; letter-spacing: 0; }
+.history__cats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.history__summary { color: var(--ink-2); font-size: 14px; }
+.history__actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+@media (max-width: 960px) {
+  .history-page__layout { grid-template-columns: 1fr; }
+  .history__detail { position: static; }
+}
+@media (max-width: 760px) {
+  .history-page__stats { grid-template-columns: 1fr; }
+  .history__cats { grid-template-columns: 1fr; }
+}

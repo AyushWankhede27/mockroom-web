@@ -1,0 +1,18 @@
+.help__grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.help__grid h2 { margin-bottom: 8px; }
+.faq { border-top: 1px solid var(--line); }
+.faq:first-of-type { border-top: 0; }
+.faq__q {
+  width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 16px 0; background: none; border: 0; text-align: left; font-weight: 600; font-size: 15px;
+}
+.faq__q span { font-size: 20px; color: var(--ink-3); }
+.faq__a { padding: 0 0 16px; color: var(--ink-2); font-size: 14px; max-width: 62ch; }
+.help__side { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.help__side p { color: var(--ink-2); font-size: 14px; }
+.help__side h3 { margin-top: 10px; }
+.help__side ul { padding-left: 18px; color: var(--ink-2); font-size: 14px; display: flex; flex-direction: column; gap: 6px; }
+
+@media (max-width: 860px) {
+  .help__grid { grid-template-columns: 1fr; }
+}

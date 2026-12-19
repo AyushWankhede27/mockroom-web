@@ -1,0 +1,102 @@
+.auth { min-height: 100vh; position: relative; }
+
+/* Top bar */
+.auth__nav { position: sticky; top: 0; z-index: 10; background: var(--glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.auth__nav-inner { max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.auth__logo { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 600; font-size: 20px; letter-spacing: -0.01em; }
+.auth__mark {
+  width: 30px; height: 30px; border-radius: 9px; color: #fff; display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  font-family: var(--font-mono); font-size: 12px; font-weight: 500; box-shadow: 0 8px 18px -8px var(--accent);
+}
+
+/* Layout */
+.auth__wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.auth__page { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: center; min-height: calc(100vh - 70px); padding: 56px 0; }
+.auth__story { display: flex; flex-direction: column; }
+
+.auth__eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); margin-bottom: 18px; }
+.auth__headline { font-family: var(--font-display); font-weight: 500; font-size: clamp(40px, 5.2vw, 64px); line-height: 1.02; letter-spacing: -0.02em; margin-bottom: 22px; }
+.auth__headline em { font-style: italic; font-weight: 400; color: var(--accent-2); }
+.auth__lede { color: var(--ink-2); font-size: 17px; max-width: 480px; margin-bottom: 30px; }
+.auth__roles { margin-top: 28px; display: flex; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--ink-3); }
+.auth__roles span { padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); }
+
+/* Form card */
+.auth__card {
+  background: var(--glass); border: 1px solid var(--line); border-radius: 22px;
+  padding: 36px; max-width: 440px; width: 100%; justify-self: end; box-shadow: var(--shadow);
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+  display: flex; flex-direction: column; gap: 4px;
+}
+.auth__card h2 { font-family: var(--font-display); font-weight: 500; font-size: 28px; letter-spacing: -0.01em; margin-bottom: 4px; }
+.auth__sub { color: var(--ink-3); font-size: 14px; margin-bottom: 22px; }
+
+.auth__google {
+  width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px;
+  padding: 11px; border-radius: 12px; border: 1px solid var(--line-2); background: var(--field);
+  font-weight: 500; font-size: 14px; transition: border-color .15s;
+}
+.auth__google:hover { border-color: var(--accent); }
+
+.auth__divider { display: flex; align-items: center; gap: 12px; margin: 22px 0; color: var(--ink-3); font-size: 12px; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; }
+.auth__divider::before, .auth__divider::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+.auth__error { background: var(--bad-soft); color: var(--bad); font-size: 13px; padding: 10px 12px; border-radius: 10px; margin-bottom: 16px; }
+
+.auth__field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; font-size: 13px; font-weight: 500; color: var(--ink-2); }
+.auth__field > span { display: flex; justify-content: space-between; }
+.auth__field > span a { color: var(--accent-ink); font-weight: 500; }
+.auth__input-wrap { position: relative; display: flex; align-items: center; }
+.auth__input-wrap > .icon:first-child { position: absolute; left: 13px; color: var(--ink-3); pointer-events: none; }
+.auth__input {
+  width: 100%; padding: 11px 14px 11px 40px; border-radius: 12px;
+  background: var(--field); border: 1px solid var(--line-2); font-size: 15px; color: var(--ink);
+  transition: border-color .15s, box-shadow .15s;
+}
+.auth__input::placeholder { color: var(--ink-3); }
+.auth__input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+.auth__input.has-toggle { padding-right: 44px; }
+.auth__toggle { position: absolute; right: 8px; background: none; border: 0; padding: 6px; color: var(--ink-3); border-radius: 8px; display: grid; place-items: center; }
+.auth__toggle:hover { color: var(--ink); }
+
+.auth__check { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-2); margin: 4px 0 22px; cursor: pointer; }
+.auth__check input { width: 16px; height: 16px; accent-color: var(--accent); }
+
+.auth__submit {
+  width: 100%; padding: 13px; border-radius: 12px; border: none; cursor: pointer;
+  background: linear-gradient(110deg, var(--accent), var(--accent-2), var(--accent));
+  background-size: 200% 100%; color: var(--on-accent);
+  font-weight: 600; font-size: 15px; display: flex; align-items: center; justify-content: center; gap: 8px;
+  box-shadow: 0 14px 28px -16px var(--accent);
+  animation: auth-sheen 6s ease-in-out infinite;
+}
+.auth__submit:disabled { opacity: .6; cursor: wait; }
+@keyframes auth-sheen { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+
+.auth__signup { text-align: center; margin-top: 22px; font-size: 14px; color: var(--ink-3); }
+.auth__signup a { color: var(--accent-ink); font-weight: 600; border-bottom: 1px solid var(--accent-2); }
+.auth__foot { margin-top: 22px; font-size: 12px; color: var(--ink-3); text-align: center; font-family: var(--font-mono); }
+
+@media (max-width: 900px) {
+  .auth__page { grid-template-columns: 1fr; gap: 40px; padding: 36px 0 56px; }
+  .auth__card { justify-self: stretch; max-width: none; padding: 28px; }
+  .auth__lede { font-size: 16px; }
+}
+@media (max-width: 680px) {
+  .auth__nav-inner { padding: 12px 16px; }
+  .auth__wrap { padding: 0 16px; }
+  .auth__card { padding: 24px 20px; border-radius: 18px; }
+  .auth__card h2 { font-size: 24px; }
+}
+
+.auth__link-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: underline;
+  cursor: pointer;
+}

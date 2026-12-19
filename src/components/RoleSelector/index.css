@@ -1,0 +1,11 @@
+.role-selector { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.role-option {
+  text-align: left; padding: 14px 16px; border-radius: 12px; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--line-2);
+  display: flex; flex-direction: column; gap: 2px; transition: border-color .15s, background .15s;
+}
+.role-option:hover { border-color: var(--ink-3); }
+.role-option strong { font-size: 15px; font-weight: 600; }
+.role-option span { font-size: 13px; color: var(--ink-3); }
+.role-option.is-selected { border-color: var(--accent); background: var(--accent-soft); }
+.role-option.is-selected strong { color: var(--accent-ink); }

@@ -1,0 +1,21 @@
+.upload {
+  border: 1.5px dashed var(--line-2); border-radius: 14px; background: var(--surface-2);
+  transition: border-color .15s, background .15s;
+}
+.upload.is-drag { border-color: var(--accent); background: var(--accent-soft); }
+.upload.has-file { border-style: solid; background: var(--surface); }
+.upload__pick {
+  width: 100%; padding: 28px 16px; background: none; border: 0; display: flex;
+  flex-direction: column; align-items: center; gap: 6px; color: var(--ink);
+}
+.upload__pick .icon { color: var(--accent-ink); margin-bottom: 4px; }
+.upload__pick span { font-size: 13px; color: var(--ink-3); }
+.upload__file { display: flex; align-items: center; gap: 14px; padding: 16px; }
+.upload__file .icon { color: var(--accent-ink); flex-shrink: 0; }
+.upload__file div { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.upload__file strong { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.upload__file span { font-size: 13px; color: var(--ink-3); }
+.upload__remove {
+  background: none; border: 1px solid var(--line-2); border-radius: 999px;
+  padding: 6px 12px; font-size: 13px; font-weight: 500;
+}

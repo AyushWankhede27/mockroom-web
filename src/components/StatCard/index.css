@@ -1,0 +1,8 @@
+.stat { display: flex; flex-direction: column; gap: 2px; padding: 18px 20px; position: relative; }
+.stat__icon {
+  position: absolute; top: 16px; right: 16px; width: 32px; height: 32px; border-radius: 10px;
+  background: var(--good-soft); color: var(--good); display: grid; place-items: center;
+}
+.stat__value { font-size: 26px; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.stat__value small { font-size: 14px; color: var(--ink-3); font-weight: 500; margin-left: 2px; }
+.stat__label { font-size: 13px; color: var(--ink-3); }

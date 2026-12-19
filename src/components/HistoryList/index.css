@@ -1,0 +1,14 @@
+.history-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.history-row {
+  width: 100%; display: flex; align-items: center; gap: 16px; text-align: left;
+  padding: 16px 18px; cursor: pointer; transition: border-color .15s, background .15s;
+}
+.history-row:hover { border-color: var(--line-2); }
+.history-row.is-selected { border-color: var(--accent); background: var(--accent-soft); }
+.history-row__main { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.history-row__role { font-size: 12px; font-weight: 600; color: var(--accent-ink); text-transform: uppercase; letter-spacing: .04em; }
+.history-row__topic { font-size: 15px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.history-row__date { font-size: 12px; color: var(--ink-3); }
+.history-row__bar { width: 84px; height: 6px; border-radius: 999px; background: var(--surface-2); overflow: hidden; flex-shrink: 0; }
+.history-row__bar span { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
+.history-row__score { width: 32px; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }

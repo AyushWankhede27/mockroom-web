@@ -1,0 +1,8 @@
+.setup__grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; align-items: start; }
+.setup__hint { font-size: 14px; margin: 4px 0 16px; }
+.setup__optional { font-size: 13px; font-weight: 500; }
+.setup__actions { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+
+@media (max-width: 860px) {
+  .setup__grid { grid-template-columns: 1fr; }
+}
